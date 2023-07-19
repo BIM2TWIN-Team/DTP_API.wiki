@@ -1,1 +1,3 @@
-Welcome to the DTP_API wiki!
+Welcome to the BIM2TWIN wiki!
+
+test2
